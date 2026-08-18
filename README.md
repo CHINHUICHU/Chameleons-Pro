@@ -1,3 +1,5 @@
+
+
 ![readme-logo (1)](https://user-images.githubusercontent.com/80673666/195984705-fd82a13f-c263-4032-8e08-9ad7a49a6de1.png)
 
 # Chameleons-Pro
@@ -60,7 +62,7 @@ CHAMELEONS PRO is a Chinese similarity detection system helps users to compare m
 - #### Synonym identification
   <p>A synonym map is built based on a pre-defined dictionary. Synonyms have the same keys in the table. Semantically similar tokens are replaced with the same tag.</p>
 - #### Keyword extraction
-  <p>Before storing articles in the database, Jieba is used for extracting keywords of articles. Keywords are used for upload to compare mode. Possible similar articles are selected based on tags rather than the full text. The number of keywords is based on the length of the article.</p>
+  <p>Before storing articles in the database, Jieba is used for extracting keywords of articles. Keywords are used for upload to compare mode. Possible similar articles are selected based on tags rather than the full text. The number of keywords is the ceiling of the article content length divided by 100.</p>
 - #### Example
 
   <br>![preprocess](https://user-images.githubusercontent.com/80673666/198674272-caa98ecc-6cb0-4521-8c09-ae63cbe36a86.gif)
